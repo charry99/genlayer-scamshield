@@ -1,5 +1,5 @@
 # v0.4.0
-# { "Depends": "py-genlayer:1jb45aa8ynh2a9c9xn3b7qqh8sm5q93hwfp7jqmwsfhh8jpz09h6" }
+# { "Depends": "py-genlayer:kzybg95x1gn21dw72m7hyg0maaap04n4nx55j9yt6fkdqxtz6bz0" }
 
 import genlayer as gl
 import json
@@ -62,7 +62,7 @@ class ScamShieldCommunityChecker(gl.contract.Contract):
 
         raw = gl.eq_principle.prompt_comparative(
             assess,
-            principle="The risk_level must be the same, and red_flags and safe_next_step must convey the same meaning. Wording may differ.",
+            "The risk_level must be the same, and red_flags and safe_next_step must convey the same meaning. Wording may differ.",
         )
         try:
             data = json.loads(raw)
